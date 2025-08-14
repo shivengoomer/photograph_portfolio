@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photography Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <h1>My Photography</h1>
+    <nav>
+      <a href="#albums">Albums</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+  <section id="albums">
+    <h2>Albums</h2>
+    <div class="albums-list">
+      <div class="album-card" onclick="location.href='#space'">
+        <div class="album-cover-box">
+          <img src="space/photo1.jpg" alt="Space Album" class="album-cover">
+        </div>
+        <h3>Space</h3>
+      </div>
+      <div class="album-card" onclick="location.href='#wildlife'">
+        <div class="album-cover-box">
+          <img src="wildlife/photo1.jpg" alt="Wildlife Album" class="album-cover">
+        </div>
+        <h3>Wildlife</h3>
+      </div>
+      <div class="album-card" onclick="location.href='#aquatic'">
+        <div class="album-cover-box">
+          <img src="aquatic/photo1.jpg" alt="Aquatic Album" class="album-cover">
+        </div>
+        <h3>Aquatic</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="space">
+    <h2>Space</h2>
+    <div class="row">
+        <div class="column">
+            <img src="space/photo1.jpg" onclick="openModal('space',1)" class="hover-shadow" alt="Space 1">
+        </div>
+        <div class="column">
+            <img src="space/photo2.jpg" onclick="openModal('space',2)" class="hover-shadow" alt="Space 2">
+        </div>
+        <div class="column">
+            <img src="space/photo3.jpg" onclick="openModal('space',3)" class="hover-shadow" alt="Space 3">
+        </div>
+        <div class="column">
+            <img src="space/photo4.jpg" onclick="openModal('space',4)" class="hover-shadow" alt="Space 4">
+        </div>
+        <div class="column">
+            <img src="space/photo5.jpg" onclick="openModal('space',5)" class="hover-shadow" alt="Space 5">
+        </div>
+        <div class="column">
+            <img src="space/photo6.jpg" onclick="openModal('space',6)" class="hover-shadow" alt="Space 6">
+        </div>
+        <div class="column">
+            <img src="space/photo7.jpg" onclick="openModal('space',7)" class="hover-shadow" alt="Space 7">
+        </div>
+        <div class="column">
+            <img src="space/photo8.jpg" onclick="openModal('space',8)" class="hover-shadow" alt="Space 8">
+        </div>
+        <div class="column">
+            <img src="space/photo9.jpg" onclick="openModal('space',9)" class="hover-shadow" alt="Space 9">
+        </div>
+        <div class="column">
+            <img src="space/photo10.jpg" onclick="openModal('space',10)" class="hover-shadow" alt="Space 10">
+        </div>
+        <div class="column">
+            <img src="space/photo11.jpg" onclick="openModal('space',11)" class="hover-shadow" alt="Space 11">
+        </div>
+    </div>
+  </section>
+
+  <section id="wildlife">
+    <h2>Wildlife</h2>
+    <div class="row">
+        <div class="column">
+            <img src="wildlife/photo1.jpg" onclick="openModal('wildlife',1)" class="hover-shadow" alt="Wildlife 1">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo2.jpg" onclick="openModal('wildlife',2)" class="hover-shadow" alt="Wildlife 2">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo3.jpg" onclick="openModal('wildlife',3)" class="hover-shadow" alt="Wildlife 3">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo4.jpg" onclick="openModal('wildlife',4)" class="hover-shadow" alt="Wildlife 4">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo5.jpg" onclick="openModal('wildlife',5)" class="hover-shadow" alt="Wildlife 5">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo6.jpg" onclick="openModal('wildlife',6)" class="hover-shadow" alt="Wildlife 6">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo7.jpg" onclick="openModal('wildlife',7)" class="hover-shadow" alt="Wildlife 7">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo8.jpg" onclick="openModal('wildlife',8)" class="hover-shadow" alt="Wildlife 8">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo9.jpg" onclick="openModal('wildlife',9)" class="hover-shadow" alt="Wildlife 9">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo10.jpg" onclick="openModal('wildlife',10)" class="hover-shadow" alt="Wildlife 10">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo11.jpg" onclick="openModal('wildlife',11)" class="hover-shadow" alt="Wildlife 11">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo12.jpg" onclick="openModal('wildlife',12)" class="hover-shadow" alt="Wildlife 12">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo13.jpg" onclick="openModal('wildlife',13)" class="hover-shadow" alt="Wildlife 13">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo14.jpg" onclick="openModal('wildlife',14)" class="hover-shadow" alt="Wildlife 14">
+        </div>
+        <div class="column">
+            <img src="wildlife/photo15.jpg" onclick="openModal('wildlife',15)" class="hover-shadow" alt="Wildlife 15">
+        </div>
+  </section>
+
+  <section id="aquatic">
+    <h2>Aquatic</h2>
+    <div class="row">
+        <div class="column">
+            <img src="aquatic/photo1.jpg" onclick="openModal('aquatic',1)" class="hover-shadow" alt="Aquatic 1">
+        </div>
+        <div class="column">
+            <img src="aquatic/photo2.jpg" onclick="openModal('aquatic',2)" class="hover-shadow" alt="Aquatic 2">
+        </div>
+        <div class="column">
+            <img src="aquatic/photo3.jpg" onclick="openModal('aquatic',3)" class="hover-shadow" alt="Aquatic 3">
+        </div>
+        <div class="column">
+            <img src="aquatic/photo4.jpg" onclick="openModal('aquatic',4)" class="hover-shadow" alt="Aquatic 4">
+        </div>
+        <div class="column">
+            <img src="aquatic/photo5.jpg" onclick="openModal('aquatic',5)" class="hover-shadow" alt="Aquatic 5">
+        </div>
+        <div class="column">
+            <img src="aquatic/photo6.jpg" onclick="openModal('aquatic',6)" class="hover-shadow" alt="Aquatic 6">
+        </div>
+        <div class="column">
+            <img src="aquatic/photo7.jpg" onclick="openModal('aquatic',7)" class="hover-shadow" alt="Aquatic 7">
+        </div>
+        <div class="column">
+            <img src="aquatic/photo8.jpg" onclick="openModal('aquatic',8)" class="hover-shadow" alt="Aquatic 8">
+        </div>
+    </div>
+  </section>
+
+  <div id="myModal" class="modal">
+  <div class="modal-content">
+    <span class="close cursor" onclick="closeModal()">X</span>
+    <div id="modalSlidesContainer"></div>
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    <div class="thumbnails-row" id="modalThumbnails"></div>
+  </div>
+</div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm  Shiven Goomer, a passionate photographer focused on Nature.</p>
+  </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email me at <a href="mailto:shivengoomer@gmail.com">shivengoomer@gmail.com</a></p>
+    </section>
+  
+    <footer>
+      <p>&copy; 2025 Shiven Goomer</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+  </html>
